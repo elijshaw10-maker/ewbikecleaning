@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EW Cleaning — Buffalo, NY</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',-apple-system,sans-serif;color:#1a1a1a;background:#f7f7f7;line-height:1.7;-webkit-font-smoothing:antialiased}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 48px;background:#0d0d0d;color:#fff;position:sticky;top:0;z-index:100;border-bottom:1px solid rgba(255,255,255,.05)}
+nav .logo{font-size:1.15rem;font-weight:700;letter-spacing:.5px}
+nav .logo span{color:#dc2626}
+nav a{color:#888;text-decoration:none;margin-left:28px;font-size:.85rem;font-weight:500;transition:color .2s;letter-spacing:.3px}
+nav a:hover{color:#fff}
+.hero{background:linear-gradient(135deg,#0d0d0d 0%,#1a1a1a 50%,#262626 100%);color:#fff;padding:112px 24px;text-align:center}
+.hero h1{font-size:3.75rem;font-weight:800;letter-spacing:-2.5px;line-height:1.1}
+.hero h1 span{color:#dc2626}
+.hero .tagline{display:inline-block;margin-top:12px;padding:6px 16px;border:1px solid rgba(220,38,38,.3);border-radius:100px;color:#dc2626;font-size:.75rem;font-weight:600;letter-spacing:1.5px;text-transform:uppercase}
+.hero p{font-size:1.15rem;color:#888;max-width:480px;margin:24px auto 0}
+.container{max-width:1080px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+.section-title{font-size:1.75rem;font-weight:700;margin-bottom:4px;letter-spacing:-.5px}
+.section-sub{color:#666;margin-bottom:44px;font-size:.9rem}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.service-card{background:#fff;padding:36px 28px;border-radius:12px;box-shadow:0 1px 3px rgba(0,0,0,.04);border:1px solid #f0f0f0;transition:all .25s}
+.service-card:hover{box-shadow:0 8px 30px rgba(0,0,0,.06);border-color:#e5e5e5}
+.service-card .icon{font-size:1.5rem;font-weight:700;color:#dc2626;margin-bottom:16px;letter-spacing:-.5px}
+.service-card h3{font-size:1.05rem;font-weight:700;margin-bottom:8px}
+.service-card p{color:#666;font-size:.85rem;line-height:1.6}
+.service-card .price{font-size:1.5rem;font-weight:800;color:#0d0d0d;margin-top:16px;letter-spacing:-.5px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.about-text p{color:#444;margin-bottom:20px;font-size:.95rem;line-height:1.7}
+.about-text p strong{color:#0d0d0d}
+.contact-form{background:#fff;padding:36px;border-radius:12px;box-shadow:0 1px 3px rgba(0,0,0,.04);border:1px solid #f0f0f0}
+.contact-form label{display:block;font-weight:600;font-size:.8rem;margin-bottom:4px;color:#333;letter-spacing:.3px;text-transform:uppercase}
+.contact-form input,.contact-form textarea,.contact-form select{width:100%;padding:11px 14px;border:1px solid #e0e0e0;border-radius:8px;font-size:.9rem;font-family:inherit;margin-bottom:18px;transition:border .2s;background:#fafafa;color:#1a1a1a}
+.contact-form input:focus,.contact-form textarea:focus,.contact-form select:focus{outline:none;border-color:#dc2626;background:#fff}
+.contact-form textarea{height:100px;resize:vertical}
+.contact-form button{width:100%;padding:13px;background:#dc2626;border:none;border-radius:8px;font-weight:600;font-size:.9rem;color:#fff;cursor:pointer;transition:opacity .2s;font-family:inherit;letter-spacing:.3px}
+.contact-form button:hover{opacity:.9}
+.contact-info{margin-top:20px;font-size:.85rem;color:#666}
+.contact-info div{margin-bottom:6px}
+.contact-info strong{color:#1a1a1a;font-weight:600}
+footer{background:#0d0d0d;color:#555;text-align:center;padding:36px 24px;font-size:.8rem;border-top:1px solid rgba(255,255,255,.03)}
+footer strong{color:#888;font-weight:600}
+@media(max-width:768px){.split{grid-template-columns:1fr;gap:36px}.hero h1{font-size:2.5rem}nav{padding:16px 20px}nav .logo{font-size:1rem}nav a{margin-left:16px;font-size:.8rem}section{padding:60px 0}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">EW <span>Cleaning</span></div>
+  <div>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <h1>EW <span>Cleaning</span></h1>
+  <div class="tagline">Road &bull; E-Bike &bull; Mountain</div>
+  <p>Upcoming Buffalo biker cleaner.</p>
+</section>
+
+<div class="container">
+
+<section id="services">
+  <h2 class="section-title">Services & Pricing</h2>
+  <p class="section-sub">Flat rates. All services include degrease, wash, dry, and chain lube.</p>
+  <div class="services-grid">
+    <div class="service-card"><div class="icon">Basic</div><h3>Basic Wash</h3><p>Frame scrub, wheel clean, chain degrease and lube.</p><div class="price">$35</div></div>
+    <div class="service-card"><div class="icon">Detail</div><h3>Full Detail</h3><p>Deep drivetrain clean, cassette removal, frame polish, brake track treatment.</p><div class="price">$65</div></div>
+    <div class="service-card"><div class="icon">E-Bike</div><h3>E-Bike Special</h3><p>Battery contact cleaning, motor housing wipe-down, wiring inspection, full detail.</p><div class="price">$85</div></div>
+    <div class="service-card"><div class="icon">Mud</div><h3>Mud Rescue</h3><p>Heavy mud removal, suspension wiper flush, dropper post service, full degrease.</p><div class="price">$75</div></div>
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="section-title">About</h2>
+  <p class="section-sub">Background and booking information.</p>
+  <div class="split">
+    <div class="about-text">
+      <p>My name is <strong>Elijsha</strong>, I'm 14 years old, and I'm starting my own bike cleaning business in Buffalo.</p>
+      <p>I service road bikes, e-bikes, and mountain bikes. You come to me — drop-off and pickup. Service area: <strong>Buffalo and surrounding areas</strong>.</p>
+      <p>Available Monday through Saturday. Call or email to book.</p>
+    </div>
+    <div>
+      <form class="contact-form" id="contact" action="https://formsubmit.co/elijshaw10@icloud.com" method="POST">
+        <input type="hidden" name="_subject" value="New EW Cleaning Booking">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://formsubmit.co/thankyou">
+        <input type="text" name="_honey" style="display:none">
+        <label for="name">Name</label>
+        <input type="text" name="Name" id="name" placeholder="Your name" required>
+        <label for="email">Email</label>
+        <input type="email" name="Email" id="email" placeholder="you@email.com" required>
+        <label for="phone">Phone</label>
+        <input type="text" name="Phone" id="phone" placeholder="(716) 555-1234">
+        <label for="bike">Bike Type</label>
+        <select name="Bike Type" id="bike">
+          <option>Road Bike</option>
+          <option>E-Bike</option>
+          <option>Mountain Bike</option>
+          <option>Other</option>
+        </select>
+        <label for="service">Service</label>
+        <select name="Service" id="service">
+          <option>Basic Wash ($35)</option>
+          <option>Full Detail ($65)</option>
+          <option>E-Bike Special ($85)</option>
+          <option>Mud Rescue ($75)</option>
+        </select>
+        <label for="message">Message / Address</label>
+        <textarea name="Message" id="message" placeholder="Location and preferred time" required></textarea>
+        <button type="submit">Send Booking Request</button>
+      </form>
+      <div class="contact-info">
+        <div><strong>Phone:</strong> (716) 334-3130</div>
+        <div><strong>Email:</strong> elijshaw10@icloud.com</div>
+        <div><strong>Service Area:</strong> Buffalo and surrounding areas</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<footer>
+  <p><strong>EW Cleaning</strong> &mdash; Buffalo, NY</p>
+</footer>
+
+</body>
+</html>
